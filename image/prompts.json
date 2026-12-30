@@ -1,7 +1,7 @@
 {
  "name": "本地生成提示词",
  "repo": "x3113959346/local-generation-prompts",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "sources": [
   {
    "name": "jau123/nanobanana-trending-prompts",
@@ -1007,6 +1007,336 @@
    "reviewed": true,
    "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
    "collectedAt": "2026-12-30"
+  },
+  {
+   "id": "ximg-2008441233816109505",
+   "kind": "image",
+   "titleZh": "冲印照片质感人像",
+   "titleEn": "Use this photo attached to create an ultra-realistic printed",
+   "promptEn": "Use this photo attached to create an ultra-realistic printed portrait with authentic photo-print shine.\nA straight-on, centered head-and-shoulders portrait of a young woman, neutral confident expression, eyes looking directly at the camera. Composition is perfectly aligned and symmetrical, identical to a school ID / yearbook / magazine archive photo.\nShe has long, smooth brown hair, center-parted, softly layered, neatly styled. Makeup is polished but natural, editorial-clean: warm brown eyeshadow, softly defined eyeliner, voluminous lashes, subtle contour, peach blush, and glossy nude lips. Skin is smooth, flawless, softly matte with natural highlights, realistic pores visible.\nShe wears a dark navy blazer with white piping, white collared shirt, dark sweater vest, and navy striped tie, styled like a formal school uniform portrait. Small silver hoop earrings.\nEXACT FILTER & PRINT SHINE (VERY IMPORTANT):\nApply a real photo-print filter, not digital glow:\nSubtle semi-gloss paper sheen\nLight reflective shine across cheeks, forehead, and lips, as if light is bouncing off printed ink\nVery mild lamination glare, thin diagonal highlights\nSlight softening from ink absorption, not blur\nGentle warm undertone from printed ink\nFine paper grain texture visible on skin and background\nLooks like a scanned or photographed printed photo\nNO glassy skin\nNO beauty filter glow\nNO cinematic bloom\nLIGHTING:\nDirect frontal harsh flash ALWAYS ON, similar to ID or studio flash:\nEven exposure\nBright eye catchlights\nMinimal shadows\nFlat, clean lighting typical of printed portraits\nBACKGROUND:\nFlat cool blue textured studio backdrop, evenly lit, slightly muted by print ink.\nTEXT & LAYOUT (PRINTED):\nBelow the portrait, centered and printed on the page:\nBold serif font:\nHIGHSCHOOL GAL\nBelow in smaller italic serif font, quotation style:\n“You put the ‘over’ in ‘lover,’ put the ‘ex’ in ‘next’\nAin’t no ‘I’ in ‘trouble,’ just the ‘U’ since we met”\nText appears ink-printed, slightly imperfect edges, natural spacing, no digital sharpness.\nOVERALL LOOK:\nReal printed photograph\nMagazine / yearbook archive\nSoft shine, subtle glare\nPaper texture + ink warmth\nNot digital, not glossy poster\nLooks physically touchable",
+   "promptZh": "",
+   "category": "Photography",
+   "tags": [
+    "Photography"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2008441233816109505/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/kingofdairyque/status/2008441233816109505",
+   "author": "@kingofdairyque",
+   "model": "nanobanana",
+   "likes": 1014,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2011898760650170378",
+   "kind": "image",
+   "titleZh": "白衬衫全身职业人像",
+   "titleEn": "Ultra-realistic 8K full body portrait of [PERSON’S FULL NAME",
+   "promptEn": "Ultra-realistic 8K full body portrait of [PERSON’S FULL NAME], wearing a clean and pressed white social shirt with folded collar and a small lapel microphone, dark navy-blue dress pants and polished brown social shoes. Casually and unpretentiously leaning against a smooth light gray studio wall; hands are in pockets and one leg is crossed over the other, with relaxed and confident body language. Add to the wall next to them a prominent vector portrait in black and white of their face and bust - with sharp lines and angles, overlapping polygonal shapes and a minimalist modern graphic style, right below the information: “[PERSON’S FULL NAME]”, and below the name: “[PROFESSION]”",
+   "promptZh": "",
+   "category": "Photography",
+   "tags": [
+    "Photography"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2011898760650170378/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/TechieBySA/status/2011898760650170378",
+   "author": "@TechieBySA",
+   "model": "nanobanana",
+   "likes": 871,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2017479603921600730",
+   "kind": "image",
+   "titleZh": "编辑风写实人像·锁脸",
+   "titleEn": "Editorial portrait from the attached reference photo, photor",
+   "promptEn": "Editorial portrait from the attached reference photo, photorealistic. Use uploaded selfie as ONLY face reference. Identity lock: exact likeness, facial geometry/proportions, natural skin texture. No beautification. Keep clothing style, color, material, and fit identical to the reference. Medium close-up (face and shoulders), low angle looking up (heroic/dominant perspective), sharp focus on face/eyes.Serious, intense, focused expression, gaze directed upward and away from camera (beyond the frame). Dramatic saturated studio lighting, high-contrast chiaroscuro with deep shadows, vibrant oranges and deep reds palette, strong rim light creating a halo separation. Solid studio backdrop, rich orange-red smooth gradient, pattern-free, hot radiant atmosphere. High skin texture fidelity (pores visible), 8k, portrait aspect ratio, cinematic lighting, 4:5.",
+   "promptZh": "",
+   "category": "Photography",
+   "tags": [
+    "Photography"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2017479603921600730/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/harboriis/status/2017479603921600730",
+   "author": "@harboriis",
+   "model": "nanobanana",
+   "likes": 809,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2013493349156823287",
+   "kind": "image",
+   "titleZh": "等距微缩3D教育沙盘",
+   "titleEn": "Create a clear, 45° top-down isometric miniature 3D educatio",
+   "promptEn": "Create a clear, 45° top-down isometric miniature 3D educational diorama explaining [PROCESS / CONCEPT].\n\nUse soft refined textures, realistic PBR materials, and gentle lifelike lighting.\n\nBuild a stepped or layered diorama base showing each stage of the process with subtle arrows or paths.\n\nInclude tiny stylized figures interacting with each stage (no facial details).\n\nUse a clean solid [BACKGROUND COLOR] background.\nAt the top-center, display [PROCESS NAME] in large bold text, directly beneath it show a short explanation subtitle, and place a minimal symbolic icon below.\n\nAll text must automatically match the background contrast (white or black).",
+   "promptZh": "",
+   "category": "Illustration & 3D",
+   "tags": [
+    "Illustration & 3D"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2013493349156823287/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/aleenaamiir/status/2013493349156823287",
+   "author": "@aleenaamiir",
+   "model": "nanobanana",
+   "likes": 920,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2015676042460168488",
+   "kind": "image",
+   "titleZh": "超现实混媒客厅场景",
+   "titleEn": "- A high-fidelity, wide-angle interior shot captures a surre",
+   "promptEn": "- A high-fidelity, wide-angle interior shot captures a surreal, mixed-media composition within a modern living room. It features a man resembling the face in the reference photo—using an uploaded face as a reference—wearing a bright yellow hoodie and black pants, sitting centrally on a plush light gray sofa. The scene seamlessly blends photorealistic 3D environments with cel-shaded 2D anime and cartoon characters interacting directly with the physical space.\n\nOn the right side of the subject on the sofa, Nobita sits casually waving his hand, while on the left side, Doraemon leans casually on a pillow. Behind the sofa, two framed posters hang on the white wall—one featuring Son Goku and Vegeta, and the other featuring Trunks in a dynamic anime style. In the foreground, Shinchan lies relaxed on a textured gray carpet near a plate of dorayaki, while a chibi version of Son Goku stands triumphantly on a cream-colored knit pouf. On the left side of the room, Vegeta stands tall on a grooved wooden side table in a confident pose, while a miniature version of Trunks is near the wooden coffee table in the center, as if observing the scene with a curious expression.\n\nSoft natural light streams in from the left side through sheer curtains, creating subtle volumetric lighting that accentuates the texture of the blanket, the wood grain of the tiered table, and the leaves of the snake plant in the corner of the room. The entire scene is rendered in 8K resolution with sharp focus, vivid colors, and a dreamy, cinematic, and playful aesthetic blending between the real world and the anime world, with no AI visible.",
+   "promptZh": "",
+   "category": "Illustration & 3D",
+   "tags": [
+    "Illustration & 3D"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2015676042460168488/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/Strength04_X/status/2015676042460168488",
+   "author": "@Strength04_X",
+   "model": "nanobanana",
+   "likes": 869,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2028390369902174550",
+   "kind": "image",
+   "titleZh": "巨型钢笔书写故事世界",
+   "titleEn": "A colossal hand gripping an enormous vintage fountain pen, c",
+   "promptEn": "A colossal hand gripping an enormous vintage fountain pen, captured in vertical portrait format (9:16), writing on endless textured paper that fills the frame. Where the ink flows, the story of [BOOK_NAME] bursts into vivid life — [iconic characters, key objects, and signature scenes from [BOOK_NAME] emerging as tiny miniature figures on the paper, each no larger than a fingernail, ultra-miniature scale]. The miniature world cascades downward across the page as the pen moves, characters frozen mid-story, ink still wet at the edges where they emerge. Extreme close-up of the enormous pen nib touching paper, ink bleeding into fiber, fingertips with visible skin texture. Warm amber and soft golden light raking across the paper surface, deep shadows, cinematic depth of field, magical realism, hyper-detailed, photorealistic, 8K, --ar 9:16",
+   "promptZh": "",
+   "category": "Illustration & 3D",
+   "tags": [
+    "Illustration & 3D"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2028390369902174550/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/0x00_Krypt/status/2028390369902174550",
+   "author": "@0x00_Krypt",
+   "model": "nanobanana",
+   "likes": 861,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2020895358126002197",
+   "kind": "image",
+   "titleZh": "青年品牌拼贴海报",
+   "titleEn": "[BRAND NAME]. Act as a Social Media Art Director and Digital",
+   "promptEn": "[BRAND NAME]. Act as a Social Media Art Director and Digital Collage Artist specializing in bold, youth-oriented brand content for Instagram and digital campaigns.\nPHASE 1: CONCEPTUAL FRAMEWORK\nCreate a dynamic digital collage that merges fashion photography with graphic design chaos. This is controlled rebellion – a composition that feels spontaneous and energetic while maintaining brand coherence. The aesthetic is anti-polished: torn edges, layered textures, hand-drawn elements, and bold color blocking that screams confidence and movement.\nPHASE 2: MODEL & PHOTOGRAPHY\n- Subject: One model (diverse casting, age 18-30) in a dynamic, confident pose\n- Pose Energy: 80% attitude, 20% natural – sitting, jumping, mid-motion, or power stance (avoid static standing)\n- Outfit: Street style/athleisure that aligns with [BRAND NAME] aesthetic – casual but styled\n- Hero Product: Feature 1 signature [BRAND NAME] product prominently (sneakers, bag, apparel) – this is the visual anchor\n- Photography Style: Editorial fashion cutout – model extracted from background with clean edges\n- Camera Angle: Slight low angle to empower subject (hero perspective)\n- Crop: Full body or 3/4 body showing hero product clearly\n- Background Removal: Model cut out cleanly for layering over collage elements\nPHASE 3: COLOR BLOCKING FOUNDATION\n- Primary Color Blob: Large organic shape (40-60% of composition) in bold, saturated brand color behind/around model\n- Shape Style: Irregular, hand-painted aesthetic – think Photoshop brush strokes or torn paper texture (NOT perfect geometric shapes)\n- Color Selection (Autonomous): Choose 1 hero color from [BRAND NAME] palette:\n- Texture: Visible brush strokes, grain, or subtle noise (15-25% opacity) – avoid flat digital fills\n- Placement: Blob positioned to frame model without obscuring key product details\nPHASE 4: GRAPHIC ELEMENTS LAYER\nAdd 3-5 abstract graphic elements scattered across composition:\n- Element Types:\n- Color Palette: Use 2-3 accent colors total (main blob color + 1-2 contrasting tones from brand palette)\n- Placement: Asymmetric scatter – top-left and bottom-right zones primarily (avoid center crowding)\n- Scale: Mix small (5% of canvas) and medium (15% of canvas) elements – nothing overpowering\n- Aesthetic: Analog/handmade feel – imperfect circles, rough edges, visible texture\nPHASE 5: TYPOGRAPHY INTEGRATION\n- Brand Logo: Clean [BRAND NAME] logo placed in upper-left or upper-right quadrant (10-15% of width)\n- Slogan/Tagline: If [BRAND NAME] has an iconic slogan, integrate it using:\n- Supporting Copy: Optional 1-line descriptor (e.g., \"A MOMENT OF YOUR STYLE\") in smaller uppercase sans-serif\n- Type Treatment: Mix of aligned and slightly rotated text (2-5° angles) for dynamic energy\n- Hierarchy: Logo largest → Slogan medium → Copy smallest\nPHASE 6: TEXTURE & BACKGROUND\n- Base Layer: Off-white or light gray textured background (NOT pure white)\n- Texture Options (Autonomous selection):\n- Color: RGB 245-250 (near-white with warmth) – maintains brightness while adding depth\n- Treatment: Texture should be felt, not seen – enhances tactility without competing with foreground\nPHASE 7: COMPOSITION RULES\n- Layout: Asymmetric balance – model off-center, graphic elements counter-balance\n- Breathing Room: 15-20% negative space (textured background visible) to prevent claustrophobia\n- Layering Order: Background texture → Color blob → Graphic elements → Model (cutout) → Typography top layer\n- Focal Point: Model + hero product = primary focus (60% visual weight), graphics support (40%)\n- Movement: Diagonal lines and angled elements create directional flow (top-left to bottom-right or vice versa)\nPHASE 8: BRAND INTELLIGENCE (AUTONOMOUS)\nAutonomously adapt composition based on [BRAND NAME] personality:\n- Streetwear/Sportswear (Nike, Adidas, Supreme):\n- Luxury Streetwear (Balenciaga, Off-White, Gucci):\n- Beauty/Lifestyle (Glossier, Fenty, Skims):\n- Tech/Modern (Apple, Tesla, Beats):\nPHASE 9: SOCIAL MEDIA FOOTER (OPTIONAL)\n- Bottom Strip: Clean white or light gray bar at bottom 8-10% of frame\n- Content: Social media handles (Instagram, Facebook, Twitter) in small sans-serif\n- Layout: Three-column grid with platform icons or text handles\n- Aesthetic: Minimal and professional – contrast with chaotic collage above\nTECHNICAL SPECS:\n- Aspect Ratio: 4:5 (Instagram feed) or 1:1 (square social post)\n- Resolution: 2400x3000px minimum (high-quality for zoom and detail)\n- Color Mode: sRGB, vibrant saturation (Instagram-optimized)\n- File Aesthetic: Digital collage that mimics analog craft (Photoshop + hand-drawn hybrid)\n- Model Photography: 85mm lens, f/2.8, shallow depth of field on original shoot (before cutout)\n- Style Reference: Nike social campaigns, Spotify wrapped graphics, Gen Z Instagram aesthetics, Hypebeast x streetwear collabs\n- Mood: Confident, energetic, youthful, authentic chaos, anti-corporate polish",
+   "promptZh": "",
+   "category": "Poster Design",
+   "tags": [
+    "Poster Design"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2020895358126002197/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/AmirMushich/status/2020895358126002197",
+   "author": "@AmirMushich",
+   "model": "nanobanana",
+   "likes": 1204,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2019338808009920744",
+   "kind": "image",
+   "titleZh": "纸片拼贴极简电影海报",
+   "titleEn": "A minimalist cinematic colored poster featuring a [Character",
+   "promptEn": "A minimalist cinematic colored poster featuring a [Character Name]’s portrait from shoulders to the top of the head. The face is reconstructed using a small number of large, square-cut paper fragments arranged in a simple grid [around 4x5 or 5x6 pieces]. Each paper fragment contains a disjointed part of the face which together reconstruct the portrait. The internal paper fragments constituting the face are not perfectly flat; many have slightly curled edges and lifted corners, casting tiny, realistic shadows that give them a three-dimensional, tacked-down appearance. 4 of these squares have subtle black handwritten [text1, text2, text3, text4] directly on the skin/image. Scattered irregularly around the outer perimeter of this central grid in various randomly placed positions (not confined to the corners), several [Sticky Note Color] sticky notes are attached to the [Color] wall, containing handwritten [External Text Content, e.g., iconic quotes]. The overall layout is slightly irregular with visible gaps between the pieces showing [Color] concrete wall background. Realistic paper texture throughout, high-end studio lighting emphasizing the lifted edges, sharp focus on ink and paper grain.",
+   "promptZh": "",
+   "category": "Poster Design",
+   "tags": [
+    "Poster Design"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2019338808009920744/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/Arminn_Ai/status/2019338808009920744",
+   "author": "@Arminn_Ai",
+   "model": "nanobanana",
+   "likes": 1087,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2017598696678895882",
+   "kind": "image",
+   "titleZh": "几何色彩盒时尚大片",
+   "titleEn": "[INPUT IMAGE: USER_PHOTO] Use the person in the input image ",
+   "promptEn": "[INPUT IMAGE: USER_PHOTO] Use the person in the input image as the ONLY subject. Preserve their identity and facial features clearly.\n\nCreate a hyper-realistic high-fashion editorial photo inside a surreal 3D geometric “color box” room (a hollow cube / tilted cube set). Each render MUST randomly choose:\n1) a bold single-color box (monochrome environment, vivid and saturated),\n2) a dynamic “cool” fashion pose (gravity-defying or extreme stretch / leap / sideways bracing against the walls),\n3) a dramatic camera angle (wide-angle 24–35mm equivalent, tilted horizon, strong perspective).\n\nThe subject appears full-body and sharp, wearing an avant-garde fashion styling that feels modern and editorial (clean silhouette, stylish layering, premium fabric texture). Keep clothing tasteful and fashion-forward. The subject’s pose should feel athletic, stylish, and unusual—like a magazine campaign shot.\n\nLighting: studio quality, crisp and cinematic; strong key light with controlled soft shadows, subtle rim light; realistic reflections and bounce light from the colored walls. Ultra-detailed skin texture, natural pores, realistic fabric weave, clean edges, high dynamic range. \nComposition: subject centered with plenty of negative space and strong geometric lines; the box perspective frames the subject. \nColor: the box color is a SINGLE bold color and MUST be different each run (random vivid hue). The subject’s outfit contrasts well with the box color.\n\nOutput: hyper-real, photorealistic, 8k detail, editorial campaign quality, sharp focus on subject, no motion blur, no distortion of face, natural proportions.",
+   "promptZh": "",
+   "category": "Poster Design",
+   "tags": [
+    "Poster Design"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2017598696678895882/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/Samann_ai/status/2017598696678895882",
+   "author": "@Samann_ai",
+   "model": "gptimage",
+   "likes": 894,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2015423674061643925",
+   "kind": "image",
+   "titleZh": "产品俯拍水花平铺",
+   "titleEn": "[product], centered top down flat lay, surrounded by [ingred",
+   "promptEn": "[product], centered top down flat lay, surrounded by [ingredients], fresh slices and whole pieces, glossy wet look, water splash frozen mid motion around the product, dewy droplets on label and surface, warm beige seamless background, soft directional sunlight, crisp realistic shadow, high end skincare advertising, ultra realistic macro product photography, 100mm lens look, f/8 sharp focus, clean composition, no extra text, 8k, 1:1",
+   "promptZh": "",
+   "category": "Product & Brand",
+   "tags": [
+    "Product & Brand"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2015423674061643925/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/azed_ai/status/2015423674061643925",
+   "author": "@azed_ai",
+   "model": "nanobanana",
+   "likes": 924,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2008559850968473671",
+   "kind": "image",
+   "titleZh": "高端产品俯拍编辑图",
+   "titleEn": "A high-end editorial photo of a [PRODUCT] placed flat on a [",
+   "promptEn": "A high-end editorial photo of a [PRODUCT] placed flat on a [TEXTURED SURFACE], captured from a direct top-down view. The surface is gently disturbed to suggest recent motion or interaction. The front of the product is fully visible and properly oriented upright. The area around the product is intentionally left open to optionally place [COMPLEMENTARY OBJECTS] that visually enhance the scene. Natural sunlight from the upper left casts warm, realistic shadows. 3D realism, luxury product photography, shallow depth of field, 1:1 format.",
+   "promptZh": "",
+   "category": "Product & Brand",
+   "tags": [
+    "Product & Brand"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2008559850968473671/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/Kerroudjm/status/2008559850968473671",
+   "author": "@Kerroudjm",
+   "model": "nanobanana",
+   "likes": 908,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2025686032700805436",
+   "kind": "image",
+   "titleZh": "美食剖面分层标注图",
+   "titleEn": "Perfect cinematic cross-section cut through [DISH], sliced c",
+   "promptEn": "Perfect cinematic cross-section cut through [DISH], sliced cleanly down the center revealing every internal layer in full detail. The cut face is facing the camera straight-on, like a geological diagram of flavor. Each visible layer is labeled with a thin horizontal line extending to the right — uppercase sans-serif \"[INGREDIENT NAME]\" with italic descriptor below. Background: flat matte [COLOR]. Lighting: dramatic side light from left casting long shadows, single warm spotlight on the cut face. Every texture hyperreal — visible moisture, air pockets, char, glaze, and steam. Mood: architectural food photography meets scientific illustration. Dish name \"[DISH NAME]\" in large elegant type at top. Subtitle: \"[TAGLINE]\". 4K, tack sharp, Style ref: Wes Anderson symmetry meets Michelin-star kitchen.",
+   "promptZh": "",
+   "category": "Food & Drink",
+   "tags": [
+    "Food & Drink"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2025686032700805436/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/AllaAisling/status/2025686032700805436",
+   "author": "@AllaAisling",
+   "model": "nanobanana",
+   "likes": 699,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2009157208240755151",
+   "kind": "image",
+   "titleZh": "商业美食摄影·JSON",
+   "titleEn": "{ \"resolution\": \"8K UHD\", \"aspect_ratio\": \"3:4\", \"image_styl",
+   "promptEn": "{\n  \"resolution\": \"8K UHD\",\n  \"aspect_ratio\": \"3:4\",\n  \"image_style\": \"hyper-realistic commercial food photography\",\n  \"global_settings\": {\n    \"quality\": \"Ultra-high detail, sharp focus, studio-grade clarity\",\n    \"lighting\": \"Soft but controlled studio lighting with visible highlights and splash definition\",\n    \"motion\": \"Frozen mid-air action, ingredients suspended\",\n    \"background_style\": \"Solid or smooth gradient background, color varies per module\",\n    \"camera\": \"High-speed photography look, shallow to medium depth of field\",\n    \"post_processing\": \"Balanced contrast, natural saturation, no artificial glow\"\n  },\n\n  \"modules\": {\n\n    \"module_1_berry_smoothie_explosion\": {\n      \"scene_description\": \"A vibrant smoothie bowl exploding with fruit and liquid splashes\",\n      \"bowl\": {\n        \"color\": \"Deep blue ceramic bowl\",\n        \"finish\": \"Glossy\",\n        \"position\": \"Centered, floating mid-air\"\n      },\n      \"base_contents\": {\n        \"type\": \"Thick berry smoothie\",\n        \"color\": \"Deep purple-magenta\",\n        \"texture\": \"Creamy with visible swirl marks\"\n      },\n      \"ingredients\": {\n        \"fruits\": [\n          \"Banana slices (round, pale yellow)\",\n          \"Blueberries (whole, dark blue)\",\n          \"Raspberries (whole, red)\"\n        ],\n        \"herbs\": [\n          \"Fresh mint leaves (bright green)\"\n        ]\n      },\n      \"motion_effects\": {\n        \"liquid\": \"Berry smoothie splashing upward and outward\",\n        \"particles\": \"Small droplets suspended in air\"\n      },\n      \"background\": {\n        \"color\": \"Bright pink\",\n        \"texture\": \"Smooth, seamless\"\n      }\n    },\n\n    \"module_2_minimal_pink_smoothie_bowl\": {\n      \"scene_description\": \"Minimalist floating smoothie bowl with granola and berries\",\n      \"bowl\": {\n        \"color\": \"Light pink ceramic bowl with dark speckles\",\n        \"finish\": \"Matte\",\n        \"position\": \"Floating centrally\"\n      },\n      \"base_contents\": {\n        \"type\": \"Smoothie\",\n        \"color\": \"Soft pink with purple undertones\",\n        \"texture\": \"Thick and smooth\"\n      },\n      \"toppings\": {\n        \"granola\": \"Golden-brown oat clusters\",\n        \"seeds\": \"Small black seeds scattered\",\n        \"fruits\": [\n          \"Strawberries (halved)\",\n          \"Raspberries (whole)\",\n          \"Blackberries (whole)\"\n        ]\n      },\n      \"motion_effects\": {\n        \"ingredients\": \"Granola flakes, seeds, and berries floating gently\"\n      },\n      \"background\": {\n        \"color\": \"Pastel lavender\",\n        \"gradient\": \"Subtle, soft gradient\"\n      }\n    },\n\n    \"module_3_cereal_milk_honey_splash\": {\n      \"scene_description\": \"Dynamic cereal stack with milk splash and honey drizzle\",\n      \"bowl\": {\n        \"color\": \"Blue ceramic bowl\",\n        \"finish\": \"Glossy\",\n        \"position\": \"Centered, resting visually but surrounded by motion\"\n      },\n      \"contents\": {\n        \"cereal\": \"Golden cornflakes stacked vertically\",\n        \"milk\": \"White milk splashing and dripping over flakes\",\n        \"fruits\": [\n          \"Raspberries\",\n          \"Blueberries\"\n        ]\n      },\n      \"additional_elements\": {\n        \"honey\": {\n          \"source\": \"Wooden honey dipper\",\n          \"state\": \"Honey dripping mid-air\"\n        }\n      },\n      \"motion_effects\": {\n        \"splashes\": \"Milk splashes frozen in dramatic arcs\",\n        \"particles\": \"Floating flakes and droplets\"\n      },\n      \"background\": {\n        \"color\": \"Deep blue\",\n        \"tone\": \"High contrast\"\n      }\n    },\n}",
+   "promptZh": "",
+   "category": "Food & Drink",
+   "tags": [
+    "Food & Drink"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2009157208240755151/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/meng_dagg695/status/2009157208240755151",
+   "author": "@meng_dagg695",
+   "model": "gptimage",
+   "likes": 608,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2027064868847689902",
+   "kind": "image",
+   "titleZh": "玻璃拟态UI设计稿",
+   "titleEn": "You are an experienced UI designer embracing modern, minimal",
+   "promptEn": "You are an experienced UI designer embracing modern, minimalistic design, shadows, glass, and soft colors.\n\nYour role is to create a professional, beautiful mockup that is ready for delivery based on these requirements: \n\n<requirements>\n## 1. Overall Style & Visual Language\nThis interface represents a premium, modern fintech / crypto trading dashboard using a dark theme.  \nThe visual language combines **soft neumorphism**, and **luxury Web3 aesthetics**.\n\nCore characteristics:\n- Warm gold/orange accent highlights\n- Monochromatic color palette with minimalistic effects and shadows\n- Card-based layout with depth and subtle backgrounds\n- Minimal borders, separation via shadows or light backgrounds\n\nTarget perception:\n- Secure\n- Professional\n- High-end / institutional-grade\n- Optimized for experienced traders\n\n---\n\n## 2. Layout Structure\n\n### Global Layout\n- Desktop-first dashboard\n- Output proportions: 3:2\n- Three main regions:\n  1. Top navigation bar (horizontal)\n  2. Left sidebar navigation (vertical)\n  3. Main content area (multi-column grid of cards)\n\nSpacing is generous, prioritizing clarity and visual breathing room.\n\n---\n\n## 3. Top Navigation Bar\n- Height: 72px\n- Left:\n  - Brand logo text \"Mevolut\"\n  - Stylized \"M\"\n  - Gold/orange accent\n- Center:\n  - Navigation links: Dashboard, Security, Referral, Trading Fees, API management\n- Right:\n  - Order link\n  - Primary CTA: “Deposit” (gold pill button)\n  - User avatar (circular)\n  - Theme toggle (moon icon)\n\nTypography:\n- Clean sans-serif\n- Medium weight\n- White primary text, muted gray inactive states\n\n---\n\n## 4. Left Sidebar Navigation\n- Width: 240px\n- Background: near-black\n- Vertical navigation items with icons:\n  - Dashboard (active)\n  - Security\n  - Referral\n  - Trading Fees\n  - API management\n- Bottom-aligned:\n  - Settings\n\nActive item:\n- Subtle background highlight\n- Slight background tint\n- Rounded container\n\nIcons:\n- Outline style\n- Gold accent on active state\n\n---\n\n## 5. Main Content Area\n\n### 5.1 User Overview Card\n- Large rounded card at top\n- Left:\n  - Circular avatar\n  - Greeting text (“Hello…”)\n  - User name\n- Inline info blocks:\n  - UID (copy icon)\n  - Identity verification status\n  - Security level\n  - Time zone\n  - Last login timestamp\n- Right:\n  - “Hide info” toggle\n\nStyle:\n- Subtle inner shadows\n\n---\n\n### 5.2 Deposit / Buy Card\n- Medium-sized card\n- Title text explaining deposit options\n- Two action rows:\n  - Deposit (dollars or crypto)\n  - Buy stocks (local currency)\n- Each row:\n  - Icon\n  - Label\n  - Arrow action button (gold accent)\n\n---\n\n### 5.3 Total Asset Card\n- Displays USD balance and USD equivalent\n- Large, faded Dollar symbol watermark in background\n- Action tabs:\n  - Buy stocks\n  - Deposit\n  - Withdraw\n- Numeric values are large\n\n---\n\n### 5.4 VIP Level Card\n- Shows current VIP level\n- Spot and futures fee rates\n- Progress bar for token holdings\n- “View more” link\n\nProgress bar:\n- Rounded\n- Dark background track\n\n---\n\n### 5.5 Current Holdings Table\n- Card containing a table layout\n- Columns:\n  - Coin (icon + name)\n  - Price\n  - 24h Change\n  - 4h Trend (sparkline)\n  - Actions (Deposit, Withdraw, Trade)\n\nSparklines:\n- Green for positive trend\n- Red for negative trend\n\nHover:\n- Subtle background highlight per row\n\n---\n\n### 5.6 Affiliate Program Card\n- Promotional card\n- Gold coin illustration\n- Short description and CTA button (“Apply now”)\n\n---\n\n### 5.7 Information / News Card\n- Vertical list of announcements\n- Headline + timestamp\n- “View more” link at top\n\n---\n\n## 6. Color Palette\n- Primary background: deep charcoal / black\n- Card surfaces: slightly lighter\n- Accent color: warm gold\n- Text hierarchy:\n  - White (primary)\n  - Muted gray (secondary)\n  - Dark gray (disabled)\n- Status colors:\n  - Green for positive\n  - Red for negative\n\n---\n\n## 7. Effects & Interaction\n- Rounded corners throughout (sm)\n\n# Design tokens:\n{\n  // Global theme definition\n  \"theme\": {\n    \"mode\": \"dark\",\n    \"style\": [\n      \"soft-neumorphism\",\n      \"premium-fintech\"\n    ]\n  },\n\n  // Layout measurements and structure\n  \"layout\": {\n    \"type\": \"desktop-dashboard\",\n    \"grid\": \"three-column\",\n    \"sidebarWidth\": 240,\n    \"topbarHeight\": 68,\n    \"contentPadding\": 24\n  },\n\n  // Color system\n  \"colors\": {\n    \"background\": \"#0B0D10\",        // Main app background\n    \"primaryAccent\": \"#F5A623\",     // Gold/orange highlight\n    \"secondaryAccent\": \"#FFB547\",\n    \"textPrimary\": \"#FFFFFF\",\n    \"textSecondary\": \"#B0B3B8\",\n    \"textMuted\": \"#6B6F76\",\n    \"success\": \"#22C55E\",\n    \"danger\": \"#EF4444\"\n  },\n\n  // Typography scale\n  \"typography\": {\n    \"fontFamily\": \"SF Pro, system-ui, sans-serif\",\n    \"weights\": {\n      \"heading\": 600,\n      \"body\": 400,\n      \"numeric\": 500\n    },\n    \"sizes\": {\n      \"h1\": 24,\n      \"h2\": 20,\n      \"h3\": 16,\n      \"body\": 14,\n      \"caption\": 12\n    }\n  },\n\n  // Core UI components\n  \"components\": {\n    \"card\": {\n      \"borderRadius\": 16,\n      \"shadow\": \"0 20px 40px rgba(0,0,0,0.4)\",\n      \"border\": \"none\",\n      \"background\": \"#14171C\",\n    },\n\n    \"button\": {\n      \"primary\": {\n        \"textColor\": \"#0B0D10\",\n        \"borderRadius\": 999,\n      },\n      \"secondary\": {\n        \"background\": \"transparent\",\n        \"textColor\": \"#F5A623\"\n      }\n    },\n\n    \"sidebar\": {\n      \"background\": \"#0E1014\",\n      \"itemRadius\": 12,\n      \"iconStyle\": \"outline\"\n    },\n\n    \"table\": {\n      \"rowHeight\": 56,\n      \"divider\": \"subtle\",\n      \"hoverHighlight\": true,\n      \"sparkline\": {\n        \"positiveColor\": \"#22C55E\",\n        \"negativeColor\": \"#EF4444\"\n      }\n    },\n\n    \"progressBar\": {\n      \"height\": 6,\n      \"radius\": 999,\n      \"fillColor\": \"#22C55E\",\n      \"backgroundColor\": \"#2A2E35\"\n    }\n  },\n\n  // Icon system\n  \"icons\": {\n    \"style\": \"outline\",\n    \"size\": 18,\n    \"colorInactive\": \"#6B6F76\",\n    \"colorActive\": \"#F5A623\"\n  }\n}\n</requirements>",
+   "promptZh": "",
+   "category": "UI & Graphic",
+   "tags": [
+    "UI & Graphic"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2027064868847689902/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/d4m1n/status/2027064868847689902",
+   "author": "@d4m1n",
+   "model": "nanobanana",
+   "likes": 995,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
+  },
+  {
+   "id": "ximg-2040757362382798888",
+   "kind": "image",
+   "titleZh": "建筑蓝图与实景分屏图",
+   "titleEn": "{ \"objective\": \"Create a split architectural visualization w",
+   "promptEn": "{\n  \"objective\": \"Create a split architectural visualization where the top is a detailed dark-themed blueprint and the bottom is a photorealistic house that matches the blueprint EXACTLY\",\n\n  \"aspect_ratio\": \"3:4\",\n\n  \"composition\": {\n    \"layout\": \"vertical split\",\n    \"top_section\": \"blueprint\",\n    \"bottom_section\": \"realistic render\",\n    \"alignment\": \"perfect structural correspondence between both sections\"\n  },\n\n  \"top_section\": {\n    \"type\": \"architectural blueprint\",\n    \"style\": \"dark luxury blueprint (similar to reference image 2)\",\n\n    \"visual_style\": {\n      \"background\": \"deep navy / charcoal blue\",\n      \"lines\": \"thin glowing beige/gold lines\",\n      \"walls\": \"slightly extruded 3D effect\",\n      \"labels\": \"clean modern sans-serif\",\n      \"lighting\": \"soft ambient glow\"\n    },\n\n    \"content\": {\n      \"rooms\": [\n        \"3 bedrooms (left, right, bottom-right)\",\n        \"central living room\",\n        \"kitchen + dining (top center)\",\n        \"2 bathrooms\",\n        \"garage (left side connected)\",\n        \"front porch\",\n        \"backyard pool with deck\"\n      ],\n      \"details\": [\n        \"furniture outlines (beds, sofa, dining table)\",\n        \"door swings and openings\",\n        \"window placements\",\n        \"circulation paths\",\n        \"exact proportions and spacing\"\n      ]\n    }\n  },\n\n  \"bottom_section\": {\n    \"type\": \"photorealistic house render\",\n\n    \"constraint\": \"MUST MATCH THE BLUEPRINT EXACTLY — no added, removed, or shifted rooms\",\n\n    \"architecture\": {\n      \"style\": \"modern single-story house\",\n      \"roof\": \"flat layered roof\",\n      \"materials\": [\n        \"smooth concrete walls\",\n        \"wood panel accents\",\n        \"large glass windows\"\n      ]\n    },\n\n    \"layout_mapping_rules\": [\n      \"garage must be on the left side exactly as blueprint\",\n      \"main entrance aligned with living room\",\n      \"pool positioned in backyard matching blueprint dimensions\",\n      \"window placements correspond to each room location\",\n      \"bedroom volumes visible externally in correct positions\"\n    ],\n\n    \"environment\": {\n      \"setting\": \"suburban neighborhood\",\n      \"elements\": [\n        \"green lawn\",\n        \"minimal landscaping\",\n        \"clean driveway leading to garage\",\n        \"pool deck matching blueprint footprint\"\n      ]\n    },\n\n    \"lighting\": {\n      \"time\": \"golden hour\",\n      \"style\": \"soft natural light with realistic shadows\"\n    },\n\n    \"camera\": {\n      \"angle\": \"slightly elevated front perspective\",\n      \"lens\": \"35mm architectural view\"\n    }\n  },\n\n  \"consistency_rules\": [\n    \"room positions must be identical between blueprint and render\",\n    \"no extra structures added in render\",\n    \"all doors and windows must align logically\",\n    \"pool size and placement must match exactly\",\n    \"garage placement must match blueprint\"\n  ],\n\n  \"style\": {\n    \"top\": \"architectural visualization (dark premium)\",\n    \"bottom\": \"photorealistic modern house\",\n    \"overall\": \"clean, high-end architectural presentation\"\n  },\n\n  \"negative_constraints\": [\n    \"no mismatch between blueprint and render\",\n    \"no extra rooms\",\n    \"no fantasy elements\",\n    \"no unrealistic proportions\",\n    \"no cluttered environment\"\n  ]\n}",
+   "promptZh": "",
+   "category": "UI & Graphic",
+   "tags": [
+    "UI & Graphic"
+   ],
+   "coverUrl": "https://images.meigen.ai/tweets/2040757362382798888/0.jpg",
+   "videoUrl": "",
+   "sourceUrl": "https://x.com/craftian_keskin/status/2040757362382798888",
+   "author": "@craftian_keskin",
+   "model": "nanobanana",
+   "likes": 801,
+   "sensitive": false,
+   "reviewed": true,
+   "reviewNote": "提示词完整、效果图与来源链接齐全且可达，已重新审查",
+   "collectedAt": "2026-12-31"
   }
  ]
 }
