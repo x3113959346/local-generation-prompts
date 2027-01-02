@@ -3,8 +3,8 @@
 从 X（Twitter）自主学习、逐条审查后收录的本地生成提示词库，接入造梦工坊 DreamStudio 提示词库自动同步。
 
 ## 类目
-- 🖼️ 图片：120 条（`image/prompts.json`）
-- 🎬 视频：120 条（`video/prompts.json`）
+- 🖼️ 图片：135 条（`image/prompts.json`）
+- 🎬 视频：135 条（`video/prompts.json`）
 - 全部：`prompts.json`
 
 每条含完整提示词、效果图/视频链接、原帖来源、作者、模型；成人内容打 `sensitive` 标记，软件安全开关控制显示。
